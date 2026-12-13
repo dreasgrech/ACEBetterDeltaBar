@@ -174,5 +174,5 @@ Delete the folder `mods\uiresources\ACEUIAppLoader\betterdeltabar` and the file 
 ---
 
 <div align="center">
-<sub>Better Delta Bar 0.2.0 · needs ACE UI App Loader 0.26.0 or newer</sub>
+<sub>Better Delta Bar 0.2.1 · needs ACE UI App Loader 0.26.0 or newer</sub>
 </div>

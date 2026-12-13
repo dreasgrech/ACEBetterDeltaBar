@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-13
+
+- Shown in racing sessions only by default with ACE UI App Loader 0.28.0; change it in Settings > Gameplay > UI APPS. Still runs on 0.26.0 or newer.
+
 ## 0.2.0 — 2026-09-24
 
 First public release. Needs ACE UI App Loader 0.26.0.
